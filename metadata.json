@@ -1,0 +1,6 @@
+{
+  "name": "CDN VPN",
+  "description": "A comprehensive CDN VPN utility. Add, test, and manage healthy CDN IPs to establish secure mock-tunneling routing configurations with real latency metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
